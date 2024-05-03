@@ -1,0 +1,1 @@
+https://vk.com/away.php?to=https%3A%2F%2Fwww.figma.com%2Ffile%2FH5725OT0vx0PTzGBim9vzP%2FSpeedRun---%25D0%259F%25D1%2580%25D0%25B5%25D0%25B7%25D0%25B5%25D0%25BD%25D1%2582%25D0%25B0%25D1%2586%25D0%25B8%25D1%258F%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3DprzKAtIaGTue0XiT-1&cc_key=
